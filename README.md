@@ -3,7 +3,7 @@
 전자공학을 전공하고, 임베디드 시스템에서 웹 서비스로 개발 경험을 넓혀왔습니다.  
 Java와 Spring Boot 기반의 백엔드 개발을 중심으로 인증, 데이터 조회, 배포 환경을 구현했습니다.
 
-<!--[Portfolio](https://canva.link/kz6tfj9fw8ruvin) | [Blog](BLOG_URL)-->
+[Portfolio](https://canva.link/66xrdfm3yd6xyoh) <!--| [Blog](BLOG_URL)-->
 
 ## Projects
 

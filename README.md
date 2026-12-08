@@ -5,8 +5,6 @@
 전자공학을 전공하며 임베디드 시스템에서 웹 서비스로 개발 경험을 넓혀왔습니다.  
 Java와 Spring Boot를 중심으로 백엔드를 개발하며, 서비스 전체를 살피고 필요한 부분을 찾아 채우는 것을 좋아합니다.
 
-**현재 관심사**　Cloud Infrastructure, CI/CD, System Monitoring
-
 <!--[Portfolio](https://canva.link/tp9tqr54njddtl2) | [Blog](BLOG_URL)-->
 
 <br/>
